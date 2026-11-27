@@ -24,9 +24,9 @@
 
 | Skill | What it teaches your agent | Install |
 |---|---|---|
-| [`spring-ai`](spring-ai/SKILL.md) | Spring AI 2.0 on Spring Boot 4 (Java 21): ChatClient, streaming over SSE, chat memory (in-memory and JDBC), thinking/reasoning output, tools, structured output, advisors, error handling, security, observability, testing, providers (Google GenAI / Gemini / Gemma, OpenAI, Anthropic, Ollama) | `npx skills add hereandnowai/agent-skills@spring-ai` |
-| [`spring-ai-rag`](spring-ai-rag/SKILL.md) | RAG in Java with Spring AI: document readers, chunking, embeddings, pgvector and other vector stores, Flyway-owned schemas, idempotent ingestion, retrieval advisors, query rewriting, citations, hybrid search, grounding, evaluation | `npx skills add hereandnowai/agent-skills@spring-ai-rag` |
-| [`deepagents`](deepagents/SKILL.md) | Python apps with LangChain `deepagents`: planning, sub-agents, virtual filesystem, human-in-the-loop, MCP | `npx skills add hereandnowai/agent-skills@deepagents` |
+| [`spring-ai`](spring-ai/SKILL.md) | Spring AI 2.0 on Spring Boot 4 (Java 21): ChatClient, streaming over SSE, chat memory (in-memory and JDBC), thinking/reasoning output, tools, structured output, advisors, error handling, security, observability, testing, providers (Google GenAI / Gemini / Gemma, OpenAI, Anthropic, Ollama) | `npx skills add hereandnowai/agent-skills --skill spring-ai` |
+| [`spring-ai-rag`](spring-ai-rag/SKILL.md) | RAG in Java with Spring AI: document readers, chunking, embeddings, pgvector and other vector stores, Flyway-owned schemas, idempotent ingestion, retrieval advisors, query rewriting, citations, hybrid search, grounding, evaluation | `npx skills add hereandnowai/agent-skills --skill spring-ai-rag` |
+| [`deepagents`](deepagents/SKILL.md) | Python apps with LangChain `deepagents`: planning, sub-agents, virtual filesystem, human-in-the-loop, MCP | `npx skills add hereandnowai/agent-skills --skill deepagents` |
 | [`angular21`](angular21/skills.md) | Angular 21: zoneless, standalone, signals-first, Signal Forms, Vitest | see [Angular 21 skill](#angular-21-skill) |
 
 Install everything at once with `npx skills add hereandnowai/agent-skills`, or list what is available with `npx skills add hereandnowai/agent-skills --list`. Without the CLI, copy a skill folder into your agent's skills directory (for Claude Code: `.claude/skills/<skill-name>/`).
