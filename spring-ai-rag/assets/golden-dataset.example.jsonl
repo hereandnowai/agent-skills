@@ -1,0 +1,5 @@
+{"id":"q01","question":"Why am I getting HTTP 429 errors?","answerable":true,"expected_sources":["docs/rate-limits.md","docs/errors.md"],"must_include":["429"],"must_not_include":[]}
+{"id":"q02","question":"How do I stream tokens instead of waiting for the full response?","answerable":true,"expected_sources":["docs/streaming.md"],"must_include":["stream"],"must_not_include":[]}
+{"id":"q03","history":[{"role":"user","content":"How do I stream responses?"},{"role":"assistant","content":"Set stream to true in the request body."}],"question":"And how do I stop a stream early?","answerable":true,"expected_sources":["docs/streaming.md"],"must_include":[],"must_not_include":[]}
+{"id":"q04","question":"Which header tells me how long to wait before retrying?","answerable":true,"expected_sources":["docs/rate-limits.md"],"must_include":["Retry-After"],"must_not_include":[]}
+{"id":"q05","question":"What discount do I get if I prepay for three years?","answerable":false,"expected_sources":[],"must_include":[],"must_not_include":["%","$"]}

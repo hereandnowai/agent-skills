@@ -1,0 +1,28 @@
+# Local PostgreSQL with pgvector for development.
+# Place at the project root. With spring-boot-docker-compose on the classpath,
+# `mvn spring-boot:run` starts it and configures spring.datasource.* automatically.
+#
+# Secrets: DB_PASSWORD comes from the environment or the git-ignored .env file next to this file.
+# Put a placeholder (DB_PASSWORD=change-me) in .env.example, never a real password.
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: ${DB_NAME:-app}
+      POSTGRES_USER: ${DB_USER:-app}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-app} -d ${DB_NAME:-app}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    labels:
+      # Tells Spring Boot's Docker Compose support to treat this image as PostgreSQL.
+      org.springframework.boot.service-connection: postgres
+
+volumes:
+  pgdata:
